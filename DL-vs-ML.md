@@ -5,4 +5,4 @@ Deep Learning
 
 (Classic) Machine Learning
 
-![ML](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Seoul-Gyeongbokgung-Sundial-02.jpg/300px-Seoul-Gyeongbokgung-Sundial-02.jpg)
+![ML](https://static4.depositphotos.com/1000833/436/i/950/depositphotos_4366632-stock-photo-sun-clock.jpg)
